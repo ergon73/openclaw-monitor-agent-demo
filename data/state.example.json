@@ -1,0 +1,11 @@
+{
+  "initialized": true,
+  "last_checked_at": "2026-06-25T03:44:23.589316+00:00",
+  "values": {
+    "competitor-business-price": 4990,
+    "competitor-business-availability": true,
+    "market-news": "Рынок работает без существенных изменений."
+  },
+  "sent_event_ids": [],
+  "digested_event_ids": []
+}
